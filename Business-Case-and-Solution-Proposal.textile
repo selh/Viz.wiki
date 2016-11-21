@@ -1,0 +1,58 @@
+Team Viz - Telus Datathon
+Solution for the City of Surrey
+ 
+Overview:
+As a growing city for new immigrants, the city of Surrey has a need for ways for new and potential residents to access key information about the city. This includes information about schools, free resources and guidance, and housing/rental costs, which has been sourced from the datasets collected by the city of Surrey. Having an easily accessible and user-friendly web guide will also help to promote and introduce the city to potential future residents. 
+
+
+Use Cases:
+As an new/potential resident of Surrey, I want to have access to a user-friendly and informative website that contains the essential information for new residents/immigrants about the city of Surrey
+ 
+As part of the City of Surrey Council, we want to have an informative user-friendly website which contains key information to help settle new residents and to promote our city to immigrants
+ 
+
+
+Summary of product:
+A user-friendly website which contains essential information about the city of Surrey for and to promote to individuals and families looking to move to BC. Data sets use include population estimates and projections, average housing and rental prices, primary and secondary school locations and catchment areas, parks and community centres, and information about language and ethnic residential areas.
+ 
+ 
+Prototype contains:
+1. Home Page:
+o   General information about the city of Surrey and why people should choose to immigrant/move here
+o   Dynamic Line chart with population estimates and predictions
+o   Out-of-Scope: add in population estimates and predictions from neighbouring cities such as Vancouver and Burnaby and Richmond for comparisons 
+ 
+2. Pages containing extensive information on further topics:
+o   I. Population Density
+o   Include race/cultural, age backgrounds (these we can take from the City of Surrey website)
+o   Include information about different areas of Surrey (these we can take from the City of Surrey website)
+·      Housing prices
+·      Schools
+·      Major Ethnic groups
+·      Transportation/ Translink  
+o   Visualized Data: coloured map that highlights key information of each region of Surrey  [Tableau]
+ 
+II. Education/Schools
+o   Include locations and catchment areas of primary and secondary schools
+o   Visualized Data: render location and catchment area of the schools with tool-tip enabled which shows information when school name/location point is clicked [Tableau or Google Maps API]
+o   Out-of-Scope: search schools by ranking (this we can take from the City of Surrey website)
+ 
+III. Free and Low Pricing Resources
+o   Include locations and information about the resources in the data set
+o   Visualized Data: render location of the schools with tool-tip enabled which shows information when event name/location point is clicked [Tableau or Google Maps API]
+ 
+IV. Parks and Community Centers
+o   Include locations of parks and community centers
+o   Visualized Data: render location of the parks and community centers with tool-tip enabled which shows information when park/center name/location point is clicked [Tableau or Google Maps API]  
+ 
+3. Location Suggestion:
+o   Allow users to select criteria and return back a list of potential residential areas for them based their selections
+
+
+
+Project Cost and Requirements:
+Time and money are required for more data to be collected from the city and its residents, which would include the cost to hire people to collect and analyze the data. Developers and web designers are also needed to maintain and improve on the website. 
+An sample of the project cost (per year, in CAD):
+Cost of hosting the website: $1000-5000
+Cost of collecting and analyzing data: $200,000-$500,000 
+Cost of maintaining and improving the website (including developers and design): $200,000-$500,000
